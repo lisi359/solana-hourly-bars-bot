@@ -12,6 +12,6 @@ symbol by a blend of 12h/36h momentum, holds the top 5 above a small
 threshold equal-weighted under the weight cap, and scales total exposure by
 market breadth (median score and share of positive symbols) so it de-risks
 into cash in broad downtrends instead of riding beta like buy-and-hold.
-Rebalancing every second bar with a 1.5%-of-equity band keeps turnover low.
+Rebalancing every second bar with a 3%-of-equity band keeps turnover low.
 No clock, no randomness, no network: the same stream always produces the
 same orders. Paper money only.

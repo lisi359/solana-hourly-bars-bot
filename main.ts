@@ -8,7 +8,7 @@
 // positive score: near-full in a broad uptrend, mostly cash in a broad
 // downtrend, so it can beat an always-invested equal-weight baseline in
 // either regime instead of only riding beta. Rebalancing runs every second
-// bar and only trades deviations larger than 1.5% of equity, which keeps
+// bar and only trades deviations larger than 3% of equity, which keeps
 // turnover (and the 15 bps round-trip cost) low. A late guardrail nudge
 // makes sure at least 8 trades happen even in a flat window.
 //
@@ -20,9 +20,9 @@ import { createInterface } from 'node:readline';
 const TOP_K = 5;
 const MIN_SCORE = -0.01;
 const REBALANCE_EVERY = 2;
-const BAND = 0.015; // fraction of equity
+const BAND = 0.03; // fraction of equity
 const MAX_SLIPPAGE_BPS = 800;
-const MIN_EXPOSURE = 0.1;
+const MIN_EXPOSURE = 0.05;
 
 interface SymInfo { symbol: string; price_scale: number; qty_scale: number }
 let symbols: SymInfo[] = [];
